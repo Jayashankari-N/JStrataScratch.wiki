@@ -1,4 +1,5 @@
 Welcome to the JStrataScratch wiki!
+
 /*
 https://platform.stratascratch.com/coding/2002-submission-types?code_type=1
 
